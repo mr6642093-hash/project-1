@@ -23,3 +23,7 @@ Open `index.html` in any modern browser. No build step or installation needed.
 
 ## Author
 Mohamed Reda — [GitHub](https://github.com/mr6642093-hash)
+
+
+## Acknowledgement
+Built as part of my Front End learning journey with [EraaSoft](https://www.linkedin.com/company/eraasoft) — @EraaSoft
